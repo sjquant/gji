@@ -62,6 +62,7 @@ const config: Config = {
 		[
 			"classic",
 			{
+				gtag: { trackingID: "G-2LF5W8T2FK" },
 				docs: {
 					sidebarPath: "./sidebars.ts",
 					remarkPlugins: [docStructuredData],
